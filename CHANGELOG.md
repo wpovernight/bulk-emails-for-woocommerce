@@ -1,5 +1,10 @@
 # Changelog
 
+### v1.2.6 (2026-12-31)
+
+- Tweak: Updated Github updater to v2.0.0
+- WooCommerce tested up to version 11.4
+
 ### v1.2.5 (2026-06-18)
 
 - Fix: WC 10.x layout breakage by using correct hooks for email selector
