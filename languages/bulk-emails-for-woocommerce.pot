@@ -2,14 +2,14 @@
 # This file is distributed under the GPLv3.
 msgid ""
 msgstr ""
-"Project-Id-Version: Bulk Emails for WooCommerce 1.2.6\n"
+"Project-Id-Version: Bulk Emails for WooCommerce 1.2.7\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/bulk-emails-for-woocommerce\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-31T14:08:35+00:00\n"
+"POT-Creation-Date: 2026-12-31T14:26:42+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: bulk-emails-for-woocommerce\n"
@@ -39,44 +39,44 @@ msgstr ""
 msgid "https://wpovernight.com"
 msgstr ""
 
-#: bulk-emails-for-woocommerce.php:101
+#: bulk-emails-for-woocommerce.php:107
 msgid "Please select an email to send."
 msgstr ""
 
-#: bulk-emails-for-woocommerce.php:102
+#: bulk-emails-for-woocommerce.php:108
 msgid "Please select at least one order."
 msgstr ""
 
-#: bulk-emails-for-woocommerce.php:110
+#: bulk-emails-for-woocommerce.php:116
 msgid "Send email"
 msgstr ""
 
-#: bulk-emails-for-woocommerce.php:126
+#: bulk-emails-for-woocommerce.php:132
 msgid "Choose an email to send"
 msgstr ""
 
 #. translators: %s: email ID
-#: bulk-emails-for-woocommerce.php:144
+#: bulk-emails-for-woocommerce.php:150
 #, php-format
 msgid "Untitled reminder (#%s)"
 msgstr ""
 
 #. translators: %s: email title
-#: bulk-emails-for-woocommerce.php:223
+#: bulk-emails-for-woocommerce.php:229
 #, php-format
 msgid "%s email notification manually sent from bulk actions."
 msgstr ""
 
-#: bulk-emails-for-woocommerce.php:239
+#: bulk-emails-for-woocommerce.php:245
 msgid "An error occurred while processing your bulk email sending request!"
 msgstr ""
 
-#: bulk-emails-for-woocommerce.php:242
+#: bulk-emails-for-woocommerce.php:248
 msgid "Your bulk emails are now scheduled to be delivered as soon as possible!"
 msgstr ""
 
 #. translators: %1$s: opening link tag, %2$s: closing link tag
-#: bulk-emails-for-woocommerce.php:277
+#: bulk-emails-for-woocommerce.php:283
 #, php-format
 msgid "Bulk Emails for WooCommerce requires %1$sWooCommerce%2$s to be installed & activated!"
 msgstr ""

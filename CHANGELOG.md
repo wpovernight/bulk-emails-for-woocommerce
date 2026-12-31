@@ -1,5 +1,9 @@
 # Changelog
 
+### v1.2.7 (2026-12-31)
+
+- Fix: Prevent a fatal error on PHP 7.4 and lower.
+
 ### v1.2.6 (2026-12-31)
 
 - Tweak: Updated Github updater to v2.0.0
