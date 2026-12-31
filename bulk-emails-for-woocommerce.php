@@ -2,6 +2,7 @@
 /**
  * Plugin Name:          Bulk Emails for WooCommerce
  * Requires Plugins:     woocommerce
+ * Requires PHP:         8.1
  * Plugin URI:           https://github.com/wpovernight/bulk-emails-for-woocommerce
  * Description:          Send emails in bulk for selected orders in WooCommerce
  * Version:              1.2.6
@@ -61,6 +62,11 @@ class WPO_BEWC {
 	 * @return void
 	 */
 	private function load_updater(): void {
+		// GitHub Updater requires PHP 8.1 or higher.
+		if ( version_compare( PHP_VERSION, '8.1', '<' ) ) {
+			return;
+		}
+
 		$plugin_file         = basename( $this->plugin_dir_path ) . '/bulk-emails-for-woocommerce.php';
 		$github_updater_file = $this->plugin_dir_path . 'github-updater/GitHubUpdater.php';
 		
